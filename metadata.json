@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Retail Analytics",
+  "description": "Multi-region retail chain executive analytics dashboard supporting Retail Weekly Sales.xlsx and Store_Master.xlsx ingestion, KPI tracking, interactive charts, filters, and automated business insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
